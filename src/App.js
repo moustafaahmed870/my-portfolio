@@ -33,6 +33,12 @@ function App() {
         desc: "Responsive interfaces with Firebase Firestore for real-time data. Integrated Google Maps and Leaflet.js, built search, filtering, and admin management features.",
         link: "cleanfuel.vercel.app",
         image: "/projects/clean-fuel.jpg",
+      },
+       {
+        title: "Lebsy - E-commerce Platform",
+        desc: " a full-stack e-commerce platform (vanilla JS clean architecture + Node/Express + Firebase, deployed on Vercel) with a customer storefront and a custom admin dashboard for managing products, discounts, and site content.",
+        link: "lebsy.vercel.app",
+        image: "/projects/lebsy.jpg",
       }
     ],
     education: "Egyptian E-Learning University (EELU) - Faculty of Computers and Information (Graduated 2026) | GPA: Very Good (High)",
