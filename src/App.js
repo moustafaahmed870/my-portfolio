@@ -39,6 +39,12 @@ function App() {
         desc: " a full-stack e-commerce platform (vanilla JS clean architecture + Node/Express + Firebase, deployed on Vercel) with a customer storefront and a custom admin dashboard for managing products, discounts, and site content.",
         link: "lebsy.vercel.app",
         image: "/projects/lebsy.jpg",
+      },
+      {
+        title: "Inferno Pizza",
+        desc: "A pizza ordering platform with real-time kitchen tracking, an admin dashboard, and Firebase-backed auth and data. Built in vanilla JS with clean architecture, deployed on Vercel with serverless image uploads. ",
+        link: "inforno.vercel.app",
+        image: "/projects/inferno.jpg",
       }
     ],
     education: "Egyptian E-Learning University (EELU) - Faculty of Computers and Information (Graduated 2026) | GPA: Very Good (High)",
